@@ -1,0 +1,1537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Premium color prediction signals with high accuracy">
+  <title>ADITYA BHAI - Premium Signals & Daily Challenge</title>
+
+  <!-- Meta Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '565108116633709');
+    fbq('track', 'PageView');
+  </script>
+  <!-- End Meta Pixel Code -->
+
+  <style>
+    :root {
+      --primary: #4e54c8;
+      --secondary: #8f94fb;
+      --accent: #ff6b6b;
+      --dark: #1a1a2e;
+      --light: #f8f9fa;
+      --success: #28a745;
+      --warning: #ffc107;
+      --gold: #FFD700;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+    body, html {
+      height: 100%;
+      overflow-x: hidden;
+      background: var(--dark);
+      scroll-behavior: smooth;
+    }
+
+    .bg-gradient {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(135deg, var(--dark) 0%, #16213e 100%);
+      z-index: -2;
+    }
+
+    .bg-pattern {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: 
+        radial-gradient(circle at 25% 25%, rgba(78, 84, 200, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 75% 75%, rgba(143, 148, 251, 0.1) 0%, transparent 50%);
+      z-index: -1;
+      opacity: 0.8;
+    }
+
+    .floating-shapes {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      z-index: -1;
+    }
+
+    .shape {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(60px);
+      opacity: 0.2;
+      animation: float 15s infinite ease-in-out;
+    }
+
+    .shape-1 {
+      width: 300px;
+      height: 300px;
+      background: var(--primary);
+      top: 20%;
+      left: 10%;
+      animation-delay: 0s;
+    }
+
+    .shape-2 {
+      width: 200px;
+      height: 200px;
+      background: var(--secondary);
+      top: 60%;
+      left: 80%;
+      animation-delay: 2s;
+    }
+
+    .shape-3 {
+      width: 150px;
+      height: 150px;
+      background: var(--accent);
+      top: 80%;
+      left: 20%;
+      animation-delay: 4s;
+    }
+
+    @keyframes float {
+      0%, 100% {
+        transform: translate(0, 0);
+      }
+      50% {
+        transform: translate(50px, 50px);
+      }
+    }
+
+    .content {
+      color: white;
+      text-align: center;
+      padding: 2rem 1.5rem;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .logo-container {
+      position: relative;
+      margin-bottom: 2rem;
+      animation: bounce 2s infinite;
+    }
+
+    @keyframes bounce {
+      0%, 100% {
+        transform: translateY(0);
+      }
+      50% {
+        transform: translateY(-20px);
+      }
+    }
+
+    .logo {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid var(--secondary);
+      box-shadow: 0 0 30px rgba(143, 148, 251, 0.5);
+      transition: all 0.5s ease;
+      position: relative;
+      z-index: 1;
+    }
+
+    .logo-ring {
+      position: absolute;
+      top: -10px;
+      left: -10px;
+      right: -10px;
+      bottom: -10px;
+      border: 2px solid rgba(143, 148, 251, 0.3);
+      border-radius: 50%;
+      animation: pulse-ring 3s infinite;
+    }
+
+    @keyframes pulse-ring {
+      0% {
+        transform: scale(0.9);
+        opacity: 1;
+      }
+      70% {
+        transform: scale(1.3);
+        opacity: 0;
+      }
+      100% {
+        opacity: 0;
+      }
+    }
+
+    .logo:hover {
+      transform: scale(1.1) rotate(10deg);
+      box-shadow: 0 0 50px rgba(143, 148, 251, 0.8);
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+      background: linear-gradient(to right, var(--secondary), var(--primary));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      font-weight: 700;
+      text-shadow: 0 2px 10px rgba(78, 84, 200, 0.3);
+      animation: text-glow 2s infinite alternate;
+    }
+
+    @keyframes text-glow {
+      from {
+        text-shadow: 0 0 5px rgba(143, 148, 251, 0.5);
+      }
+      to {
+        text-shadow: 0 0 15px rgba(143, 148, 251, 0.8);
+      }
+    }
+
+    .tagline {
+      font-size: 1.1rem;
+      color: rgba(255, 255, 255, 0.8);
+      margin-bottom: 2rem;
+      position: relative;
+      display: inline-block;
+    }
+
+    .tagline::after {
+      content: '';
+      position: absolute;
+      bottom: -10px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 50px;
+      height: 3px;
+      background: linear-gradient(to right, var(--primary), var(--secondary));
+      border-radius: 3px;
+      animation: line-grow 1.5s ease-out;
+    }
+
+    @keyframes line-grow {
+      from {
+        width: 0;
+      }
+      to {
+        width: 50px;
+      }
+    }
+
+    .stats-container {
+      display: flex;
+      justify-content: space-around;
+      width: 100%;
+      max-width: 500px;
+      margin: 2rem 0;
+      flex-wrap: wrap;
+    }
+
+    .stat-box {
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 15px;
+      padding: 1rem;
+      margin: 0.5rem;
+      min-width: 120px;
+      backdrop-filter: blur(5px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+      transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      transform: translateY(20px) scale(0.95);
+      opacity: 0;
+    }
+
+    .stat-box.animated {
+      animation: stat-pop 0.8s forwards;
+    }
+
+    @keyframes stat-pop {
+      0% {
+        transform: translateY(20px) scale(0.95);
+        opacity: 0;
+      }
+      100% {
+        transform: translateY(0) scale(1);
+        opacity: 1;
+      }
+    }
+
+    .stat-box:hover {
+      transform: translateY(-10px) scale(1.05) !important;
+      box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+      z-index: 10;
+    }
+
+    .stat-value {
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: var(--secondary);
+      margin-bottom: 0.3rem;
+      animation: pulse 2s infinite;
+    }
+
+    .stat-label {
+      font-size: 0.8rem;
+      color: rgba(255, 255, 255, 0.7);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .button-container {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      width: 100%;
+      max-width: 350px;
+      margin: 2rem 0;
+    }
+
+    .telegram-button {
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      color: white;
+      padding: 1rem;
+      font-size: 1.1rem;
+      font-weight: 600;
+      border-radius: 12px;
+      text-decoration: none;
+      border: none;
+      box-shadow: 0 5px 15px rgba(78, 84, 200, 0.4);
+      transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+      transform: scale(0.9);
+      opacity: 0;
+    }
+
+    .telegram-button.animated {
+      animation: button-pop 0.8s forwards;
+    }
+
+    @keyframes button-pop {
+      0% {
+        transform: scale(0.9);
+        opacity: 0;
+      }
+      50% {
+        transform: scale(1.1);
+      }
+      100% {
+        transform: scale(1);
+        opacity: 1;
+      }
+    }
+
+    .telegram-button::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+      transition: 0.5s;
+    }
+
+    .telegram-button:hover {
+      transform: translateY(-5px) scale(1.05) !important;
+      box-shadow: 0 15px 25px rgba(78, 84, 200, 0.8);
+    }
+
+    .telegram-button:hover::before {
+      left: 100%;
+    }
+
+    .telegram-icon {
+      margin-right: 10px;
+      font-size: 1.3rem;
+    }
+
+    .timer-container {
+      background: rgba(0, 0, 0, 0.3);
+      border-radius: 15px;
+      padding: 1.5rem;
+      margin: 1.5rem 0;
+      backdrop-filter: blur(5px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+      transform: scale(0.9);
+      opacity: 0;
+    }
+
+    .timer-container.animated {
+      animation: timer-appear 0.8s forwards;
+    }
+
+    @keyframes timer-appear {
+      0% {
+        transform: scale(0.9);
+        opacity: 0;
+      }
+      50% {
+        transform: scale(1.05);
+      }
+      100% {
+        transform: scale(1);
+        opacity: 1;
+      }
+    }
+
+    .timer-title {
+      font-size: 1rem;
+      color: rgba(255, 255, 255, 0.7);
+      margin-bottom: 0.5rem;
+    }
+
+    .timer {
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: var(--accent);
+      display: flex;
+      align-items: baseline;
+      justify-content: center;
+    }
+
+    .timer-sec {
+      font-size: 1rem;
+      color: rgba(255, 255, 255, 0.7);
+      margin-left: 5px;
+    }
+
+    .testimonials {
+      margin: 2rem 0;
+      width: 100%;
+    }
+
+    .testimonial-card {
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 15px;
+      padding: 1.5rem;
+      margin: 1rem 0;
+      backdrop-filter: blur(5px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      text-align: left;
+      transform: translateX(-20px);
+      opacity: 0;
+      transition: all 0.5s ease;
+    }
+
+    .testimonial-card.animated {
+      animation: slide-in 0.8s forwards;
+    }
+
+    @keyframes slide-in {
+      to {
+        transform: translateX(0);
+        opacity: 1;
+      }
+    }
+
+    .testimonial-text {
+      font-style: italic;
+      margin-bottom: 1rem;
+      position: relative;
+    }
+
+    .testimonial-text::before {
+      content: '"';
+      font-size: 3rem;
+      color: rgba(255, 255, 255, 0.1);
+      position: absolute;
+      top: -20px;
+      left: -10px;
+    }
+
+    .testimonial-author {
+      font-weight: 600;
+      color: var(--secondary);
+    }
+
+    .offer-badge {
+      background: linear-gradient(135deg, #ff9a9e 0%, #fad0c4 100%);
+      color: var(--dark);
+      padding: 0.5rem 1rem;
+      border-radius: 50px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      display: inline-block;
+      margin: 1rem 0;
+      box-shadow: 0 5px 15px rgba(255, 154, 158, 0.4);
+      transform: translateY(-20px);
+      opacity: 0;
+    }
+
+    .offer-badge.animated {
+      animation: badge-appear 0.8s forwards, pulse 2s infinite 1s, shake 5s infinite 1s;
+    }
+
+    @keyframes badge-appear {
+      to {
+        transform: translateY(0);
+        opacity: 1;
+      }
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.05); }
+      100% { transform: scale(1); }
+    }
+
+    @keyframes shake {
+      0%, 100% { transform: rotate(0deg); }
+      1% { transform: rotate(-2deg); }
+      2% { transform: rotate(2deg); }
+      3% { transform: rotate(-2deg); }
+      4% { transform: rotate(2deg); }
+      5% { transform: rotate(0deg); }
+    }
+
+    .guarantee {
+      display: flex;
+      align-items: center;
+      margin: 1rem 0;
+      font-size: 0.9rem;
+      color: rgba(255, 255, 255, 0.8);
+      transform: translateY(20px);
+      opacity: 0;
+    }
+
+    .guarantee.animated {
+      animation: fade-up 0.8s forwards;
+    }
+
+    @keyframes fade-up {
+      to {
+        transform: translateY(0);
+        opacity: 1;
+      }
+    }
+
+    .guarantee-icon {
+      color: var(--success);
+      margin-right: 10px;
+      font-size: 1.2rem;
+    }
+
+    footer {
+      margin-top: 2rem;
+      font-size: 0.8rem;
+      color: rgba(255, 255, 255, 0.5);
+      transform: translateY(20px);
+      opacity: 0;
+    }
+
+    footer.animated {
+      animation: fade-up 0.8s forwards;
+    }
+
+    .confetti {
+      position: fixed;
+      width: 10px;
+      height: 10px;
+      background-color: var(--accent);
+      opacity: 0;
+      z-index: 9999;
+      animation: confetti-fall 5s linear forwards;
+    }
+
+    @keyframes confetti-fall {
+      0% {
+        transform: translateY(-100px) rotate(0deg);
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(100vh) rotate(360deg);
+        opacity: 0;
+      }
+    }
+
+    .floating {
+      animation: floating 3s ease-in-out infinite;
+    }
+
+    @keyframes floating {
+      0%, 100% {
+        transform: translateY(0);
+      }
+      50% {
+        transform: translateY(-15px);
+      }
+    }
+
+    /* VIP Section Styles */
+    .vip-benefits {
+      background: rgba(255,255,255,0.1);
+      padding: 1.5rem;
+      border-radius: 15px;
+      margin: 2rem 0;
+      backdrop-filter: blur(5px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      transform: scale(0.95);
+      opacity: 0;
+      transition: all 0.5s ease;
+    }
+
+    .vip-benefits.animated {
+      animation: vip-appear 0.8s forwards;
+    }
+
+    @keyframes vip-appear {
+      to {
+        transform: scale(1);
+        opacity: 1;
+      }
+    }
+
+    .vip-benefits h3 {
+      color: var(--accent);
+      margin-bottom: 1rem;
+      text-align: center;
+      font-size: 1.3rem;
+      position: relative;
+      display: inline-block;
+      width: 100%;
+    }
+
+    .vip-benefits h3::after {
+      content: '';
+      position: absolute;
+      bottom: -8px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 80px;
+      height: 3px;
+      background: var(--accent);
+      border-radius: 3px;
+    }
+
+    .vip-benefits ul {
+      text-align: left;
+      list-style-type: none;
+      padding: 0 1rem;
+    }
+
+    .vip-benefits li {
+      margin-bottom: 0.8rem;
+      padding-left: 1.5rem;
+      position: relative;
+      color: rgba(255, 255, 255, 0.9);
+      font-size: 0.95rem;
+      transition: all 0.3s ease;
+    }
+
+    .vip-benefits li:hover {
+      transform: translateX(5px);
+      color: white;
+    }
+
+    .vip-benefits li::before {
+      content: '✓';
+      position: absolute;
+      left: 0;
+      color: var(--success);
+      font-weight: bold;
+    }
+
+    /* Ripple Effect */
+    .ripple {
+      position: absolute;
+      border-radius: 50%;
+      background-color: rgba(255, 255, 255, 0.4);
+      transform: scale(0);
+      animation: ripple 0.6s linear;
+      pointer-events: none;
+    }
+
+    @keyframes ripple {
+      to {
+        transform: scale(4);
+        opacity: 0;
+      }
+    }
+
+    /* Glow Effect */
+    .glow {
+      animation: glow 2s infinite alternate;
+    }
+
+    @keyframes glow {
+      from {
+        box-shadow: 0 0 5px rgba(143, 148, 251, 0.5);
+      }
+      to {
+        box-shadow: 0 0 20px rgba(143, 148, 251, 0.8);
+      }
+    }
+
+    /* Floating Coins Animation */
+    .floating-coins {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: -1;
+    }
+
+    .coin {
+      position: absolute;
+      width: 20px;
+      height: 20px;
+      background: radial-gradient(circle at center, #FFD700 0%, #FFA500 100%);
+      border-radius: 50%;
+      opacity: 0;
+      animation: float-coin 10s linear infinite;
+      box-shadow: 0 0 10px gold;
+    }
+
+    @keyframes float-coin {
+      0% {
+        transform: translateY(100vh) translateX(0) rotate(0deg);
+        opacity: 0;
+      }
+      10% {
+        opacity: 1;
+      }
+      90% {
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(-100px) translateX(100px) rotate(360deg);
+        opacity: 0;
+      }
+    }
+
+    /* Success Flash */
+    .success-flash {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(40, 167, 69, 0.3);
+      z-index: 9998;
+      pointer-events: none;
+      opacity: 0;
+      animation: flash 1s ease-out;
+    }
+
+    @keyframes flash {
+      0% { opacity: 0.8; }
+      100% { opacity: 0; }
+    }
+
+    /* Daily Challenge Section */
+    .challenge-container {
+      background: rgba(255, 215, 0, 0.1);
+      border: 1px solid rgba(255, 215, 0, 0.3);
+      border-radius: 15px;
+      padding: 1.5rem;
+      margin: 2rem 0;
+      backdrop-filter: blur(5px);
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+      transform: scale(0.95);
+      opacity: 0;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .challenge-container.animated {
+      animation: vip-appear 0.8s forwards;
+    }
+
+    .challenge-container::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, #FFD700, #FFA500, #FFD700);
+      animation: progress 3s infinite linear;
+    }
+
+    @keyframes progress {
+      0% { background-position: 0% 50%; }
+      100% { background-position: 100% 50%; }
+    }
+
+    .challenge-title {
+      color: var(--gold);
+      font-size: 1.5rem;
+      margin-bottom: 1rem;
+      text-align: center;
+      font-weight: 700;
+      text-shadow: 0 0 10px rgba(255, 215, 0, 0.5);
+    }
+
+    .challenge-steps {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      margin: 1.5rem 0;
+    }
+
+    .challenge-step {
+      display: flex;
+      align-items: center;
+      background: rgba(0, 0, 0, 0.3);
+      padding: 0.8rem;
+      border-radius: 10px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .challenge-step::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 5px;
+      height: 100%;
+      background: var(--gold);
+    }
+
+    .step-number {
+      background: var(--gold);
+      color: var(--dark);
+      width: 25px;
+      height: 25px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      margin-right: 1rem;
+      flex-shrink: 0;
+    }
+
+    .step-text {
+      color: rgba(255, 255, 255, 0.9);
+      font-size: 0.9rem;
+    }
+
+    .challenge-highlight {
+      color: var(--gold);
+      font-weight: 600;
+    }
+
+    .challenge-button {
+      background: linear-gradient(135deg, #FFD700, #FFA500);
+      color: var(--dark);
+      padding: 1rem;
+      font-size: 1.1rem;
+      font-weight: 600;
+      border-radius: 12px;
+      text-decoration: none;
+      border: none;
+      box-shadow: 0 5px 15px rgba(255, 215, 0, 0.4);
+      transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+      transform: scale(0.9);
+      opacity: 0;
+      margin-top: 1rem;
+    }
+
+    .challenge-button.animated {
+      animation: button-pop 0.8s forwards;
+    }
+
+    .challenge-button:hover {
+      transform: translateY(-5px) scale(1.05) !important;
+      box-shadow: 0 15px 25px rgba(255, 215, 0, 0.8);
+    }
+
+    /* New Fast Join Section */
+    .fast-join {
+      background: rgba(40, 167, 69, 0.1);
+      border: 1px solid rgba(40, 167, 69, 0.3);
+      border-radius: 15px;
+      padding: 1.5rem;
+      margin: 2rem 0;
+      backdrop-filter: blur(5px);
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+      transform: scale(0.95);
+      opacity: 0;
+    }
+
+    .fast-join.animated {
+      animation: vip-appear 0.8s forwards;
+    }
+
+    .fast-join-title {
+      color: var(--success);
+      font-size: 1.3rem;
+      margin-bottom: 1rem;
+      text-align: center;
+      font-weight: 700;
+    }
+
+    .fast-join-text {
+      color: rgba(255, 255, 255, 0.9);
+      font-size: 0.95rem;
+      margin-bottom: 1.5rem;
+      text-align: center;
+    }
+
+    .fast-join-button {
+      background: linear-gradient(135deg, var(--success), #5cb85c);
+      color: white;
+      padding: 1rem;
+      font-size: 1.1rem;
+      font-weight: 600;
+      border-radius: 12px;
+      text-decoration: none;
+      border: none;
+      box-shadow: 0 5px 15px rgba(40, 167, 69, 0.4);
+      transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+      transform: scale(0.9);
+      opacity: 0;
+    }
+
+    .fast-join-button.animated {
+      animation: button-pop 0.8s forwards;
+    }
+
+    .fast-join-button:hover {
+      transform: translateY(-5px) scale(1.05) !important;
+      box-shadow: 0 15px 25px rgba(40, 167, 69, 0.8);
+    }
+
+    /* New Features */
+    .section-header {
+      font-size: 1.8rem;
+      margin: 2rem 0 1rem;
+      color: var(--secondary);
+      position: relative;
+      display: inline-block;
+    }
+
+    .section-header::after {
+      content: '';
+      position: absolute;
+      bottom: -8px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 80px;
+      height: 3px;
+      background: var(--secondary);
+      border-radius: 3px;
+    }
+
+    .disclaimer {
+      background: rgba(255, 107, 107, 0.1);
+      border: 1px solid rgba(255, 107, 107, 0.3);
+      border-radius: 10px;
+      padding: 1rem;
+      margin: 1.5rem 0;
+      font-size: 0.85rem;
+      text-align: left;
+      color: rgba(255, 255, 255, 0.8);
+    }
+
+    .disclaimer strong {
+      color: var(--accent);
+    }
+
+    .channel-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      width: 100%;
+      margin: 1.5rem 0;
+    }
+
+    .channel-item {
+      display: flex;
+      align-items: center;
+      background: rgba(255, 255, 255, 0.05);
+      padding: 1rem;
+      border-radius: 10px;
+      transition: all 0.3s ease;
+    }
+
+    .channel-item:hover {
+      background: rgba(255, 255, 255, 0.1);
+      transform: translateY(-3px);
+    }
+
+    .channel-icon {
+      background: var(--primary);
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-right: 1rem;
+      flex-shrink: 0;
+    }
+
+    .channel-info {
+      flex: 1;
+      text-align: left;
+    }
+
+    .channel-name {
+      font-weight: 600;
+      color: white;
+      margin-bottom: 0.3rem;
+    }
+
+    .channel-desc {
+      font-size: 0.85rem;
+      color: rgba(255, 255, 255, 0.7);
+    }
+
+    .channel-join {
+      background: var(--primary);
+      color: white;
+      padding: 0.5rem 1rem;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.3s ease;
+    }
+
+    .channel-join:hover {
+      background: var(--secondary);
+      transform: scale(1.05);
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 2rem;
+      }
+      
+      .stats-container {
+        flex-direction: column;
+        align-items: center;
+      }
+      
+      .stat-box {
+        width: 100%;
+        max-width: 200px;
+      }
+
+      .floating-shapes {
+        display: none;
+      }
+
+      .vip-benefits li {
+        font-size: 0.85rem;
+      }
+
+      .challenge-title {
+        font-size: 1.3rem;
+      }
+
+      .channel-item {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .channel-icon {
+        margin-right: 0;
+        margin-bottom: 0.5rem;
+      }
+
+      .channel-info {
+        text-align: center;
+        margin-bottom: 0.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NoScript Pixel Fallback -->
+  <noscript>
+    <img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=565108116633709&ev=PageView&noscript=1"/>
+  </noscript>
+  <!-- End NoScript -->
+
+  <div class="bg-gradient"></div>
+  <div class="bg-pattern"></div>
+  <div class="floating-shapes">
+    <div class="shape shape-1"></div>
+    <div class="shape shape-2"></div>
+    <div class="shape shape-3"></div>
+  </div>
+  <div class="floating-coins" id="floating-coins"></div>
+
+  <div class="content">
+    <div class="logo-container floating">
+      <div class="logo-ring"></div>
+      <img src="https://i.ibb.co/Q3f7YLp0/IMG-20250521-195137-710.jpg" alt="ADITYA BHAI" class="logo">
+    </div>
+    
+    <h1>ADITYA BHAI</h1>
+    <p class="tagline">India's Most Trusted Color Prediction Signals</p>
+    
+    <div class="offer-badge">
+      LIMITED TIME OFFER - JOIN NOW!
+    </div>
+    
+    <div class="stats-container">
+      <div class="stat-box">
+        <div class="stat-value">99%</div>
+        <div class="stat-label">Accuracy</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-value">10K+</div>
+        <div class="stat-label">Traders</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-value">₹5K+</div>
+        <div class="stat-label">Daily Profit</div>
+      </div>
+    </div>
+    
+    <div class="guarantee">
+      <span class="guarantee-icon">✓</span>
+      <span>200+ Users Making Daily Profits With Our Signals</span>
+    </div>
+    
+    <div class="timer-container">
+      <div class="timer-title">OFFER ENDS IN</div>
+      <div class="timer">
+        <span id="countdown">60</span>
+        <span class="timer-sec">SECONDS</span>
+      </div>
+    </div>
+    
+    <!-- Fast Join Section -->
+    <div class="fast-join">
+      <h3 class="fast-join-title">FAST JOIN - LIMITED SPOTS!</h3>
+      <p class="fast-join-text">Only 50 spots left for today's premium signals. Join now before we close registration!</p>
+      <a href="https://t.me/+LUYhMcM2lWlhZjJl" class="fast-join-button" target="_blank" id="fast-join-button">
+        <span class="telegram-icon">✈</span> JOIN FAST CHANNEL
+      </a>
+    </div>
+    
+    <div class="button-container">
+      <a href="https://t.me/+LUYhMcM2lWlhZjJl" class="telegram-button" target="_blank" id="main-button">
+        <span class="telegram-icon">✈</span> NUMBER SURESHOT CHANNEL
+      </a>
+    </div>
+
+    <div class="button-container" style="margin-top: 0;">
+      <a href="https://t.me/+66D_J6mOd0s2OWY1" class="telegram-button" target="_blank" style="background: linear-gradient(135deg, #ff9a9e, #fad0c4); color: #1a1a2e;" id="vip-button">
+        <span class="telegram-icon">✈</span> VIP TRADE DAILY CHANNEL
+      </a>
+    </div>
+
+    <!-- Daily Challenge Section -->
+    <div class="challenge-container">
+      <h3 class="challenge-title">DAILY 500 TO 10K CHALLENGE</h3>
+      <p style="color: rgba(255, 255, 255, 0.9); text-align: center; margin-bottom: 1.5rem; font-size: 0.95rem;">
+        Transform <span class="challenge-highlight">₹500 to ₹10,000</span> daily with our proven strategy!
+      </p>
+      
+      <div class="challenge-steps">
+        <div class="challenge-step">
+          <div class="step-number">1</div>
+          <div class="step-text">Start with <span class="challenge-highlight">₹500</span> capital</div>
+        </div>
+        <div class="challenge-step">
+          <div class="step-number">2</div>
+          <div class="step-text">Follow our <span class="challenge-highlight">premium signals</span></div>
+        </div>
+        <div class="challenge-step">
+          <div class="step-number">3</div>
+          <div class="step-text">Use our <span class="challenge-highlight">betting strategy</span></div>
+        </div>
+        <div class="challenge-step">
+          <div class="step-number">4</div>
+          <div class="step-text">Withdraw <span class="challenge-highlight">₹10,000+</span> daily profit</div>
+        </div>
+      </div>
+      
+      <a href="https://t.me/+66D_J6mOd0s2OWY1" class="challenge-button" target="_blank" id="challenge-button">
+        <span class="telegram-icon">✈</span> JOIN CHALLENGE NOW
+      </a>
+    </div>
+
+    <!-- All Channels Section -->
+    <h2 class="section-header">ALL CHANNELS</h2>
+    
+    <div class="channel-list">
+      <div class="channel-item">
+        <div class="channel-icon">📊</div>
+        <div class="channel-info">
+          <div class="channel-name">Number Sureshot Channel</div>
+          <div class="channel-desc">Premium color prediction signals with high accuracy</div>
+        </div>
+        <a href="https://t.me/+LUYhMcM2lWlhZjJl" class="channel-join" target="_blank">Join</a>
+      </div>
+      
+      <div class="channel-item">
+        <div class="channel-icon">⭐</div>
+        <div class="channel-info">
+          <div class="channel-name">VIP Trade Daily Channel</div>
+          <div class="channel-desc">Exclusive signals and strategies for VIP members</div>
+        </div>
+        <a href="https://t.me/+66D_J6mOd0s2OWY1" class="channel-join" target="_blank">Join</a>
+      </div>
+      
+      <div class="channel-item">
+        <div class="channel-icon">🔄</div>
+        <div class="channel-info">
+          <div class="channel-name">Backup Channel</div>
+          <div class="channel-desc">Alternative channel for important updates</div>
+        </div>
+        <a href="https://t.me/+4a5I52aiPocxZTll" class="channel-join" target="_blank">Join</a>
+      </div>
+      
+      <div class="channel-item">
+        <div class="channel-icon">🚀</div>
+        <div class="channel-info">
+          <div class="channel-name">Level 1 Hack Channel</div>
+          <div class="channel-desc">Advanced strategies and UI improvements</div>
+        </div>
+        <a href="https://t.me/+8KTh5zGKPdNmNzc9" class="channel-join" target="_blank">Join</a>
+      </div>
+    </div>
+
+    <div class="vip-benefits">
+      <h3>VIP MEMBERS GET:</h3>
+      <ul>
+        <li>10-15 Premium Signals Daily</li>
+        <li>Early Access to Predictions</li>
+        <li>Personal Support from Aditya Bhai</li>
+        <li>Risk Management Guidance</li>
+        <li>Exclusive Winning Strategies</li>
+        <li>24/7 Priority Assistance</li>
+      </ul>
+    </div>
+    
+    <div class="testimonials">
+      <div class="testimonial-card">
+        <p class="testimonial-text">Joined Aditya Bhai's signals last month and my earnings have tripled! The accuracy is unbelievable.</p>
+        <p class="testimonial-author">- Rahul S., Delhi</p>
+      </div>
+      <div class="testimonial-card">
+        <p class="testimonial-text">Best decision I made was subscribing to VIP channel. Made back my investment in 2 days!</p>
+        <p class="testimonial-author">- Priya M., Mumbai</p>
+      </div>
+      <div class="testimonial-card">
+        <p class="testimonial-text">From losing money daily to consistent profits - Aditya Bhai changed my trading game completely!</p>
+        <p class="testimonial-author">- Vikram P., Bangalore</p>
+      </div>
+    </div>
+    
+    <div class="disclaimer">
+      <strong>Disclaimer:</strong> Trading and color prediction involve financial risk. Past performance is not indicative of future results. Only invest what you can afford to lose. This is not financial advice.
+    </div>
+    
+    <footer>
+      © 2024 ADITYA BHAI SIGNALS | All Rights Reserved
+    </footer>
+  </div>
+
+  <script>
+    // Initialize animations when page loads
+    document.addEventListener('DOMContentLoaded', function() {
+      // Create floating coins
+      createFloatingCoins();
+      
+      // Animate elements with delay
+      setTimeout(() => {
+        document.querySelectorAll('.stat-box').forEach((box, index) => {
+          setTimeout(() => {
+            box.classList.add('animated');
+          }, index * 200);
+        });
+      }, 300);
+
+      setTimeout(() => {
+        document.querySelector('.offer-badge').classList.add('animated');
+      }, 800);
+
+      setTimeout(() => {
+        document.querySelector('.guarantee').classList.add('animated');
+      }, 1000);
+
+      setTimeout(() => {
+        document.querySelector('.timer-container').classList.add('animated');
+      }, 1200);
+
+      setTimeout(() => {
+        document.querySelector('.fast-join').classList.add('animated');
+      }, 1400);
+
+      setTimeout(() => {
+        document.querySelectorAll('.telegram-button').forEach(btn => {
+          btn.classList.add('animated');
+        });
+      }, 1600);
+
+      setTimeout(() => {
+        document.querySelector('.challenge-container').classList.add('animated');
+      }, 1800);
+
+      setTimeout(() => {
+        document.querySelector('.challenge-button').classList.add('animated');
+      }, 1900);
+
+      setTimeout(() => {
+        document.querySelectorAll('.channel-item').forEach((item, index) => {
+          setTimeout(() => {
+            item.classList.add('animated');
+          }, index * 200);
+        });
+      }, 2000);
+
+      setTimeout(() => {
+        document.querySelector('.vip-benefits').classList.add('animated');
+      }, 2200);
+
+      setTimeout(() => {
+        document.querySelectorAll('.testimonial-card').forEach((card, index) => {
+          setTimeout(() => {
+            card.classList.add('animated');
+          }, index * 300);
+        });
+      }, 2400);
+
+      setTimeout(() => {
+        document.querySelector('.disclaimer').classList.add('animated');
+      }, 2800);
+
+      setTimeout(() => {
+        document.querySelector('footer').classList.add('animated');
+      }, 3000);
+    });
+
+    // Create floating coins animation
+    function createFloatingCoins() {
+      const coinsContainer = document.getElementById('floating-coins');
+      const coinsCount = 15;
+      
+      for (let i = 0; i < coinsCount; i++) {
+        const coin = document.createElement('div');
+        coin.classList.add('coin');
+        
+        // Random position and animation delay
+        const left = Math.random() * 100;
+        const delay = Math.random() * 15;
+        const duration = 5 + Math.random() * 10;
+        
+        coin.style.left = `${left}%`;
+        coin.style.animationDelay = `${delay}s`;
+        coin.style.animationDuration = `${duration}s`;
+        
+        coinsContainer.appendChild(coin);
+      }
+    }
+
+    // Countdown timer
+    let timeLeft = 60;
+    const countdownEl = document.getElementById('countdown');
+
+    function restartTimer() {
+      timeLeft = 60;
+      countdownEl.innerText = timeLeft;
+      timer = setInterval(() => {
+        timeLeft--;
+        countdownEl.innerText = timeLeft < 10 ? '0' + timeLeft : timeLeft;
+        if (timeLeft <= 0) {
+          clearInterval(timer);
+          createConfetti();
+          createSuccessFlash();
+          restartTimer();
+        }
+      }, 1000);
+    }
+
+    let timer = setInterval(() => {
+      timeLeft--;
+      countdownEl.innerText = timeLeft < 10 ? '0' + timeLeft : timeLeft;
+      if (timeLeft <= 0) {
+        clearInterval(timer);
+        createConfetti();
+        createSuccessFlash();
+        restartTimer();
+      }
+    }, 1000);
+
+    // Confetti effect
+    function createConfetti() {
+      const colors = ['#4e54c8', '#8f94fb', '#ff6b6b', '#28a745', '#ffc107', '#FFD700'];
+      for (let i = 0; i < 150; i++) {
+        const confetti = document.createElement('div');
+        confetti.className = 'confetti';
+        confetti.style.left = Math.random() * 100 + 'vw';
+        confetti.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+        confetti.style.width = Math.random() * 10 + 5 + 'px';
+        confetti.style.height = Math.random() * 10 + 5 + 'px';
+        confetti.style.animationDuration = Math.random() * 3 + 2 + 's';
+        document.body.appendChild(confetti);
+        
+        // Remove confetti after animation
+        setTimeout(() => {
+          confetti.remove();
+        }, 5000);
+      }
+    }
+
+    // Success flash effect
+    function createSuccessFlash() {
+      const flash = document.createElement('div');
+      flash.className = 'success-flash';
+      document.body.appendChild(flash);
+      
+      setTimeout(() => {
+        flash.remove();
+      }, 1000);
+    }
+
+    // Button hover effect enhancement
+    const mainButton = document.getElementById('main-button');
+    const vipButton = document.getElementById('vip-button');
+    const challengeButton = document.getElementById('challenge-button');
+    const fastJoinButton = document.getElementById('fast-join-button');
+    
+    mainButton.addEventListener('mouseenter', () => {
+      createConfetti();
+    });
+    
+    vipButton.addEventListener('mouseenter', () => {
+      createConfetti();
+      createFloatingCoins();
+    });
+
+    challengeButton.addEventListener('mouseenter', () => {
+      createConfetti();
+      createFloatingCoins();
+    });
+
+    fastJoinButton.addEventListener('mouseenter', () => {
+      createConfetti();
+    });
+
+    // Add ripple effect to buttons
+    document.querySelectorAll('.telegram-button, .challenge-button, .fast-join-button, .channel-join').forEach(button => {
+      button.addEventListener('click', function(e) {
+        e.preventDefault();
+        
+        // Create ripple
+        const ripple = document.createElement('span');
+        ripple.classList.add('ripple');
+        this.appendChild(ripple);
+        
+        // Get click position
+        const x = e.clientX - e.target.getBoundingClientRect().left;
+        const y = e.clientY - e.target.getBoundingClientRect().top;
+        
+        // Position ripple
+        ripple.style.left = `${x}px`;
+        ripple.style.top = `${y}px`;
+        
+        // Remove ripple after animation
+        setTimeout(() => {
+          ripple.remove();
+        }, 1000);
+        
+        // Create success effects
+        createConfetti();
+        createSuccessFlash();
+        
+        // Open link after animation
+        setTimeout(() => {
+          window.open(this.href, '_blank');
+        }, 300);
+      });
+    });
+
+    // Add scroll animations
+    const animateOnScroll = () => {
+      const elements = document.querySelectorAll('.stat-box, .testimonial-card, .guarantee, footer, .vip-benefits, .challenge-container, .fast-join, .channel-item, .disclaimer');
+      elements.forEach(element => {
+        const elementPosition = element.getBoundingClientRect().top;
+        const screenPosition = window.innerHeight / 1.3;
+        
+        if (elementPosition < screenPosition && !element.classList.contains('animated')) {
+          element.classList.add('animated');
+        }
+      });
+    };
+
+    window.addEventListener('scroll', animateOnScroll);
+
+    // Add glow effect to important elements periodically
+    setInterval(() => {
+      const elements = [mainButton, vipButton, challengeButton, fastJoinButton, document.querySelector('.offer-badge'), document.querySelector('.challenge-title')];
+      elements.forEach(el => {
+        el.classList.add('glow');
+        setTimeout(() => {
+          el.classList.remove('glow');
+        }, 2000);
+      });
+    }, 5000);
+
+    // Simulate limited spots countdown
+    let spotsLeft = 50;
+    const spotsElement = document.querySelector('.fast-join-text');
+    
+    setInterval(() => {
+      if (spotsLeft > 0) {
+        spotsLeft -= Math.floor(Math.random() * 3) + 1;
+        if (spotsLeft < 0) spotsLeft = 0;
+        document.querySelector('.fast-join-text').textContent = `Only ${spotsLeft} spots left for today's premium signals. Join now before we close registration!`;
+        
+        if (spotsLeft < 10) {
+          document.querySelector('.fast-join').style.background = 'rgba(255, 69, 69, 0.1)';
+          document.querySelector('.fast-join').style.borderColor = 'rgba(255, 69, 69, 0.3)';
+          document.querySelector('.fast-join-title').style.color = '#ff4545';
+        }
+      }
+    }, 10000);
+  </script>
+</body>
+</html>
